@@ -184,7 +184,7 @@ namespace HtmlAgilityPack.CssSelectors.NetCore.UnitTests
             Assert.IsTrue(elements[0].Id == "strict-starts-with-tests");
         }
         
-        [DataTestMethod]
+        [DataTestMethod] // TODO: Replace with [TestMethod] after PR #19 merges.
         [DataRow("odd")]  
         [DataRow("even")]  
         public void GetElementsByNthChildOddEven(string selector)
